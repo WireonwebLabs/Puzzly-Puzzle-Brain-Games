@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Puzzly-Puzzle-Brain-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Puzzly-Puzzle-Brain-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Puzzly** — Fun Puzzle Games & Brain Challenges
+**Puzzly** — Jeux de puzzle amusants et défis cérébraux
 
-[**⬇ Download Puzzly APK**](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases/download/v15/Puzzly-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases) · [Site web](https://wireonweblabs.netlify.app/app/puzzly)
+[**⬇ Télécharger Puzzly APK**](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases/download/v15/Puzzly-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases) · [Site web](https://wireonweblabs.netlify.app/app/puzzly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Puzzly banner" />
@@ -22,11 +22,11 @@
 
 ## Fonctionnalités
 
-- **Relaxing Themes:** Immerse yourself in clean visual designs and comfortable color schemes.
-- **Daily Milestone Tracking:** Stay consistent with daily rewards and streak tracking systems.
-- **Offline Accessibility:** Play your favorite puzzles anytime, anywhere — no active internet required.
-- **Interruption-Free Option:** Focus completely on your gameplay experience.
-- **Balanced Difficulties:** Explore thoughtfully structured stages built for all personal skill levels.
+- **Thèmes relaxants:** Plongez-vous dans des designs visuels épurés et des palettes de couleurs confortables.
+- **Suivi quotidien des jalons:** Restez cohérent avec les récompenses quotidiennes et les systèmes de suivi des séquences.
+- **Accessibilité hors ligne:** Jouez à vos puzzles préférés à tout moment et en tout lieu, sans connexion Internet active requise.
+- **Option sans interruption:** Concentrez-vous entièrement sur votre expérience de jeu.
+- **Difficultés équilibrées:** Explorez des étapes soigneusement structurées, conçues pour tous les niveaux de compétences personnelles.
 
 ## Comment installer
 
@@ -39,4 +39,4 @@
 
 Créé par [WireonwebLabs](https://wireonweblabs.netlify.app) · Assistance: wireonweblabs@gmail.com
 
-<sub>Mots-clés: puzzly, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Mots-clés: perplexe, décontracté et sportif, jeux Android, jeux mobiles, télécharger l'apk</sub>

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Puzzly-Puzzle-Brain-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Puzzly-Puzzle-Brain-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Puzzly** — Fun Puzzle Games & Brain Challenges
+**Puzzly** — 有趣的益智游戏和脑力挑战
 
-[**⬇ Download Puzzly APK**](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases/download/v15/Puzzly-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/puzzly)
+[**⬇ 下载 Puzzly APK**](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases/download/v15/Puzzly-v15.apk) · [全部版本](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/puzzly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Puzzly banner" />
@@ -22,11 +22,11 @@
 
 ## 功能亮点
 
-- **Relaxing Themes:** Immerse yourself in clean visual designs and comfortable color schemes.
-- **Daily Milestone Tracking:** Stay consistent with daily rewards and streak tracking systems.
-- **Offline Accessibility:** Play your favorite puzzles anytime, anywhere — no active internet required.
-- **Interruption-Free Option:** Focus completely on your gameplay experience.
-- **Balanced Difficulties:** Explore thoughtfully structured stages built for all personal skill levels.
+- **放松主题:** 沉浸在简洁的视觉设计和舒适的配色方案中。
+- **每日里程碑跟踪:** 与每日奖励和连续打卡跟踪系统保持一致。
+- **支持离线访问:** 随时随地畅玩您最喜爱的拼图游戏——无需联网。
+- **无中断选项:** 完全专注于您的游戏体验。
+- **平衡的难度:** 探索精心设计的关卡，适合所有个人技能水平。
 
 ## 安装方法
 
@@ -39,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: puzzly, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: puzzly, 休闲和运动, 安卓游戏, 手机游戏, apk下载</sub>

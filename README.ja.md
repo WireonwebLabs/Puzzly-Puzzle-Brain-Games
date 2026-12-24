@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Puzzly-Puzzle-Brain-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Puzzly-Puzzle-Brain-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Puzzly** — Fun Puzzle Games & Brain Challenges
+**Puzzly** — 楽しいパズル ゲームと頭脳チャレンジ
 
-[**⬇ Download Puzzly APK**](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases/download/v15/Puzzly-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/puzzly)
+[**⬇ Puzzly APK をダウンロード**](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases/download/v15/Puzzly-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/Puzzly-Puzzle-Brain-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/puzzly)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Puzzly banner" />
@@ -22,11 +22,11 @@
 
 ## 主な機能
 
-- **Relaxing Themes:** Immerse yourself in clean visual designs and comfortable color schemes.
-- **Daily Milestone Tracking:** Stay consistent with daily rewards and streak tracking systems.
-- **Offline Accessibility:** Play your favorite puzzles anytime, anywhere — no active internet required.
-- **Interruption-Free Option:** Focus completely on your gameplay experience.
-- **Balanced Difficulties:** Explore thoughtfully structured stages built for all personal skill levels.
+- **リラックスできるテーマ:** クリーンなビジュアルデザインと快適な配色を満喫してください。
+- **毎日のマイルストーンの追跡:** 毎日の報酬と連続記録追跡システムを常に利用してください。
+- **オフラインアクセシビリティ:** いつでもどこでもお気に入りのパズルをプレイできます。アクティブなインターネットは必要ありません。
+- **無中断オプション:** ゲームプレイ体験に完全に集中してください。
+- **バランスの取れた難易度:** あらゆる個人のスキル レベルに合わせて構築された、考え抜かれて構成されたステージを探索してください。
 
 ## インストール方法
 
